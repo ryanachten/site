@@ -1,4 +1,4 @@
-Lead engineer with experience in fullstack system design, development and delivery. 
+Full-stack engineer with experience in system design, development and delivery. 
 
 Proven track record leading global products and cross-functional teams.
 
