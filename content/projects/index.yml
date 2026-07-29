@@ -1,9 +1,29 @@
 projects:
-  - name: cmdo
+  - name: hazard
     featured: true
+    year: 2026
+    topics:
+      - TUI
+      - pathfinding
+    heroImage:
+      remote: >-
+        https://raw.githubusercontent.com/ryanachten/hazard/refs/heads/main/docs/hazard_1080x520_hero.gif
+      local: hero-images/hazard.webp
+    archived: false
+    languages:
+      - Go
+      - Shell
+    description: Terminal-based hazard evacuation simulation 💀
+    homepage: ''
+    githubUrl: https://github.com/ryanachten/hazard
+    tools:
+      - bubbletea
+      - github-actions
+  - name: cmdo
+    featured: false
     year: 2023
     topics:
-      - command-line tool
+      - TUI
     heroImage:
       remote: >-
         https://raw.githubusercontent.com/ryanachten/cmdo/main/docs/cmdo_promo.png
@@ -64,10 +84,10 @@ projects:
     languages:
       - Vue
       - TypeScript
-      - JavaScript
       - GLSL
       - HCL
       - SCSS
+      - JavaScript
     description: Statically generated portfolio and blog 🚀
     homepage: https://ryanachten.com/
     githubUrl: https://github.com/ryanachten/site
@@ -230,7 +250,7 @@ projects:
       - webgl
     archived: false
     homepage: ''
-    githubUrl: https://github.com/ryanachten/Vertice
+    githubUrl: https://github.com/ryanachten/vertice
     description: Virtual artefact 3D archive 🏛
     heroImage:
       remote: >-

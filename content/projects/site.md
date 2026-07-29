@@ -11,10 +11,10 @@ archived: false
 languages:
   - Vue
   - TypeScript
-  - JavaScript
   - GLSL
   - HCL
   - SCSS
+  - JavaScript
 description: Statically generated portfolio and blog 🚀
 homepage: https://ryanachten.com/
 githubUrl: https://github.com/ryanachten/site
@@ -86,7 +86,7 @@ $ yarn dev
 
 # build for production and launch server
 $ yarn build
-$ yarn start
+$ yarn preview
 
 # generate static project
 $ yarn generate
