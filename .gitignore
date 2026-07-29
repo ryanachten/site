@@ -95,6 +95,7 @@ sw.*
 terraform.tfstate*
 
 setup.ps1
+setup.sh
 
 # Nuxt build output
 .output
