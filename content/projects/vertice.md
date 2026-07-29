@@ -16,7 +16,7 @@ tools:
   - webgl
 archived: false
 homepage: ''
-githubUrl: https://github.com/ryanachten/Vertice
+githubUrl: https://github.com/ryanachten/vertice
 description: Virtual artefact 3D archive 🏛
 heroImage:
   remote: >-

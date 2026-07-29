@@ -18,7 +18,7 @@ tools:
   - ec2
   - expo
   - github-actions
-  - mongodb
+  - mysql
   - react
   - react-native
   - terraform

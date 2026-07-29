@@ -1,9 +1,9 @@
 ---
 name: cmdo
-featured: true
+featured: false
 year: 2023
 topics:
-  - command-line tool
+  - TUI
 heroImage:
   remote: https://raw.githubusercontent.com/ryanachten/cmdo/main/docs/cmdo_promo.png
   local: hero-images/cmdo.webp
