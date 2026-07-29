@@ -56,7 +56,7 @@ export const downloadHeroImage = async ({
     await transformImage(image, imagePath)
     return {
       remote: remoteHeroImage,
-      local: imagePath.replace('static/', ''),
+      local: imagePath.replace('public/', ''),
     }
   } catch (error) {
     console.error('Error downloading hero image', error)
